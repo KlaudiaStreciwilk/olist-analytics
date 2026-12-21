@@ -1,5 +1,5 @@
 # Olist Analytics
-
+![Tests](https://github.com/KlaudiaStreciwilk/olist-analytics/actions/workflows/tests.yml/badge.svg)
 End-to-end data project on the Brazilian E-Commerce Public Dataset by Olist (~100k orders, 9 related tables).
 
 ## Goals
@@ -17,7 +17,7 @@ End-to-end data project on the Brazilian E-Commerce Public Dataset by Olist (~10
 - [ ] Sales forecasting
 - [x] ML models
 - [ ] AI review classification
-- [ ] Tests and CI
+- [x] Tests and CI
 
 ## Data
 Download the dataset from Kaggle and extract the CSV files to `data/raw/`.
