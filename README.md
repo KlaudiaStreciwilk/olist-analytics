@@ -13,9 +13,9 @@ End-to-end data project on the Brazilian E-Commerce Public Dataset by Olist (~10
 ## Status
 - [x] Project setup and data check
 - [ ] Database and data quality checks
-- [ ] Exploratory analysis
+- [x] Exploratory analysis
 - [ ] Sales forecasting
-- [ ] ML models
+- [x] ML models
 - [ ] AI review classification
 - [ ] Tests and CI
 
